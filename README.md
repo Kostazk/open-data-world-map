@@ -6,14 +6,14 @@ A world wall map built from open data, in two editions: Antique and Midnight Sou
 
 | Edition | Size | File |
 |---|---|---|
-| Antique | 10,004 × 7,110 px | [PNG, 88 MB](https://github.com/Kostazk/open-data-world-map/releases/latest/download/open_data_world_map_antique.png) |
-| Midnight Soundings | 9,557 × 6,793 px | [PNG, 81 MB](https://github.com/Kostazk/open-data-world-map/releases/latest/download/open_data_world_map_midnight_soundings.png) |
+| Antique | 7,200 × 5,117 px | [JPG, 14 MB](https://open-data-world-map.pages.dev/dl/open_data_world_map_antique.jpg?v=23) |
+| Midnight Soundings | 7,200 × 5,117 px | [JPG, 16 MB](https://open-data-world-map.pages.dev/dl/open_data_world_map_midnight_soundings.jpg?v=23) |
 
-Both print at 200 to 210 dpi at 121 × 86 cm, including a plain margin for hanging.
+For a larger file or the code, open an [issue](https://github.com/Kostazk/open-data-world-map/issues) and say what you'd like to do with it.
 
 ## Licence
 
-The map images are under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): print, share and adapt them with credit, but don't sell them. Please credit "Open-data world map, open-data-world-map.pages.dev". The source data below keeps its own terms.
+© Kostazk. The map images are under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): print, share and adapt them with credit, but don't sell them or prints of them. Please credit "Open-data world map, © Kostazk". The source data below keeps its own terms.
 
 ## Sources
 
