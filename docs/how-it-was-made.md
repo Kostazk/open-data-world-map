@@ -9,4 +9,4 @@ The map starts from Tom Patterson's public-domain Equal Earth political map. Eve
 5. **Currents and sea ice.** Currents are traced through measured flow, starting from a point on each current's core. The sea-ice limits are the 1981–2010 median edges. (`currents.py`, `sea_ice.py`)
 6. **Checks.** After each build a script opens the finished PDF, reads the lettering back and compares every letter with what was meant: the right character, in the right place, with nothing extra. The demo runs the same check.
 
-Steps 1, 3, 4, 5 and 6 use the tools in `mapkit/`. The rest of the build (re-projecting the base artwork, colours, relief, the large spread-out titles, the frame, the insets and the print file) isn't in this repository.
+Steps 1, 3, 4, 5 and 6 use the tools in `mapkit/`. The rest of the build (re-projecting the base artwork, colours, relief, the large spread-out titles, the frame, the insets and the print file) isn't in this repository, but I share it for genuine non-commercial projects: message [u/Kostaz](https://www.reddit.com/user/Kostaz) on Reddit.
