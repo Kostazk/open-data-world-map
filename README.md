@@ -9,11 +9,43 @@ A world wall map built from open data, in two editions: Antique and Midnight Sou
 | Antique | 7,200 × 5,117 px | [JPG, 14 MB](https://open-data-world-map.pages.dev/dl/open_data_world_map_antique.jpg?v=23) |
 | Midnight Soundings | 7,200 × 5,117 px | [JPG, 16 MB](https://open-data-world-map.pages.dev/dl/open_data_world_map_midnight_soundings.jpg?v=23) |
 
-For a larger file or the code, open an [issue](https://github.com/Kostazk/open-data-world-map/issues) and say what you'd like to do with it.
+For a larger file, open an [issue](https://github.com/Kostazk/open-data-world-map/issues) and say what you'd like to do with it.
+
+## Code
+
+`mapkit/` holds the reusable tools behind the map. They make maps, but not this one: the finished artwork, its lettering and hand-tuned positions, and the scripts that assemble the print file are not here. If you need them, open an issue.
+
+| File | What it does |
+|---|---|
+| `projections.py` | Six world projections, forward and inverse, including Winkel Tripel and Equal Earth |
+| `labels.py` | Finds each name a free place, then reads the finished PDF back and checks every letter |
+| `waterlines.py` | Engraved-style lines along the coasts, broken round the lettering |
+| `currents.py` | Traces ocean currents through measured mean flow |
+| `sea_ice.py` | Reads NSIDC's median sea-ice edges as longitude and latitude |
+
+Try the demo, a small world map from Natural Earth data (tested with Python 3.14):
+
+```
+pip install -r requirements.txt
+python examples/demo.py
+python -m unittest discover tests
+```
+
+![The demo: a plain world map with city names and engraved coast lines](docs/demo.png)
+
+[How the map was made](docs/how-it-was-made.md) · [Where to get the data](docs/data.md)
+
+The code was written by AI coding assistants, with me directing and reviewing.
 
 ## Licence
 
-© Kostazk. The map images are under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): print, share and adapt them with credit, but don't sell them or prints of them. Please credit "Open-data world map, © Kostazk". The source data below keeps its own terms.
+The map images and the code are free for non-commercial use only.
+
+**Map images:** © Kostazk. The map images are under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): print, share and adapt them with credit, but don't sell them or prints of them. Please credit "Open-data world map, © Kostazk".
+
+**Code:** © Kostazk, [PolyForm Noncommercial 1.0.0](LICENSE.md). Use it, change it and share it for any non-commercial purpose.
+
+The source data below keeps its own terms, as do the demo's Natural Earth data (public domain) and Alegreya font (SIL Open Font License, `examples/font/OFL.txt`).
 
 ## Sources
 

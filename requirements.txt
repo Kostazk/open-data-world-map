@@ -1,0 +1,7 @@
+numpy
+opencv-python-headless
+PyMuPDF
+pikepdf
+shapely>=2.1
+pyshp
+fonttools
