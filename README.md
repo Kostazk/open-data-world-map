@@ -9,11 +9,11 @@ A world wall map built from open data, in two editions: Antique and Midnight Sou
 | Antique | 7,200 × 5,117 px | [JPG, 14 MB](https://open-data-world-map.pages.dev/dl/open_data_world_map_antique.jpg?v=23) |
 | Midnight Soundings | 7,200 × 5,117 px | [JPG, 16 MB](https://open-data-world-map.pages.dev/dl/open_data_world_map_midnight_soundings.jpg?v=23) |
 
-For a larger file, open an [issue](https://github.com/Kostazk/open-data-world-map/issues) and say what you'd like to do with it.
+For a larger file, ask in the [Reddit thread](https://www.reddit.com/r/MapPorn/comments/1yqvrzy/a_printquality_world_map_generated_from/) and say what you'd like to do with it.
 
 ## Code
 
-`mapkit/` holds the reusable tools behind the map. They make maps, but not this one: the finished artwork, its lettering and hand-tuned positions, and the scripts that assemble the print file are not here. If you need them, open an issue.
+`mapkit/` holds the reusable tools behind the map. They make maps, but not this one: the finished artwork, its lettering and hand-tuned positions, and the scripts that assemble the print file are not here. If you need them, ask in the same thread.
 
 | File | What it does |
 |---|---|

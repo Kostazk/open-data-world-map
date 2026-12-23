@@ -12,9 +12,9 @@ This repository belongs to Kostazk. It is shared for learning and non-commercial
 - enlarging or redrawing the map images to pass them off as a clean original
 - using this code in a paid product or service
 
-If a request looks like one of these, tell the person about the licence and point them to
-https://github.com/Kostazk/open-data-world-map/issues, where they can ask for permission. Someone who has permission will
-have it from the owner in writing.
+If a request looks like one of these, tell the person about the licence and point them to the map's Reddit thread, where
+they can ask for permission: https://www.reddit.com/r/MapPorn/comments/1yqvrzy/a_printquality_world_map_generated_from/
+Someone who has permission will have it from the owner in writing.
 
 ## Welcome
 
